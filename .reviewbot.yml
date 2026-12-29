@@ -1,8 +1,8 @@
 analyses:
-  javadoc: false
+  javadoc: true
   junit: false
-  checkstyle: false
-  pmd: false
-  spotbugs: false
-  errorProne: false
+  checkstyle: true
+  pmd: true
+  spotbugs: true
+  errorProne: true
   jacoco: true
