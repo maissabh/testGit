@@ -4,6 +4,8 @@ public class Main{
     System.out.println("hi");
     int i = 3;
     System.out.println(i+5);
+    int j = 6;
+    System.out.println(j+2);
     
   }
 }
