@@ -5,4 +5,4 @@ analyses:
   pmd: false
   spotbugs: false
   errorProne: false
-  jacoco: false
+  jacoco: true
