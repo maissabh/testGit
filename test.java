@@ -1,6 +1,5 @@
 public class Main{
-  int main(){
+  static void main(){
     IO.println("hello");
-    IO.println("salut");
   }
 }
